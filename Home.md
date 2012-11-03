@@ -3,7 +3,7 @@ Welcome to the JDynA framework wiki!
 # What is it?
 JDynA is a JAVA library for the management of persistable object properties in a dynamic fashion. The structure of domain objects can be modified by adding, removing or altering properties, also via web UI, without need for any change in the database. 
 
-# How?
+# How does it work?
 The JDynA framework provides java classes mapped with Hibernate to manage an extensible persistent data model.
 The basic object of the JDynA framework are:
 * AnagraficaObject: the central class of the framework. Domain objects need to extend this class or embed it. In this way its can be configured at runtime to store typed properties in a RDBMS friendly way
