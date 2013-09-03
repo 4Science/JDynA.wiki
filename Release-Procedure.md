@@ -37,7 +37,7 @@ _more details: http://maven.apache.org/maven-release/maven-release-plugin/exampl
 
 _more details: http://maven.apache.org/maven-release/maven-release-plugin/examples/prepare-release.html_
 
-* if mvn release has errors, then follow this step:
-* * clone mvn-repo `git clone git@github.com:CILEA/mvn-repo.git`
-* * from jdyna root run `mvn -DaltDeploymentRepository=repo::default::file:../mvn-repo/releases clean deploy`
-* * go into mvn-repo and added/commit/pushed the changes
+if mvn release has errors, then follow this step:
+* clone mvn-repo `git clone git@github.com:CILEA/mvn-repo.git`
+* from jdyna root run `mvn -DaltDeploymentRepository=repo::default::file:../mvn-repo/releases clean deploy`
+* go into mvn-repo and added/commit/pushed the changes
