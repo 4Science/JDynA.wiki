@@ -1,6 +1,6 @@
 ##  Release Numbering Convention
 
-### Release Numbering Scheme: [major].[minor] (e.g. 3.0, 3.1, 3.2, 4.0)
+### Release Numbering Scheme: [major].[minor]
 
 * Major Releases: incrementing the first number ('major') will represent a new MAJOR release of JDynA. A major release may include any or all of the following: new features, system improvements, architectural changes, bug fixes. All major releases end in ".0", so "3.0", "4.0", and "5.0" would all represent major releases.
 * Minor (Bug-Fix) Releases: incrementing the second number ('minor') will represent a new MINOR release of JDynA. A minor release will only include bug fixes to an existing major release. For example, "3.1" and "3.2" would represent two minor releases which only include bug fixes to the "3.0" major release.
