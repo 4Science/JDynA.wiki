@@ -32,7 +32,7 @@ _more details: http://maven.apache.org/maven-release/maven-release-plugin/exampl
 * mvn release:perform
     > Performing a release runs the following release phases:
         > * Checkout from an SCM URL with optional tag
-        > * Run the predefined Maven goals to release the project (by default, deploy site-deploy)`
+        > * Run the predefined Maven goals to release the project (by default, deploy site-deploy)
 _more details: http://maven.apache.org/maven-release/maven-release-plugin/examples/prepare-release.html_
 * if mvn release has errors, then follow this step:
 * * clone mvn-repo `git clone git@github.com:CILEA/mvn-repo.git`
