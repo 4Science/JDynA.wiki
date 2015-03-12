@@ -7,7 +7,7 @@
 
 ##  Prerequisites
 ### Verify Release Privileges
-* Write access to the JDynA GitHub repository hosted at https://github.com/CILEA/JDynA.
+* Write access to the JDynA GitHub repository hosted at https://github.com/CINECA/JDynA.
 
 ### Use Maven 3 or above
 Make sure you're using a recent version of Maven. As of this writing, Maven 3.0.3 or 3.0.4 is known to work. 
