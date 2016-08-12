@@ -7,7 +7,7 @@
 
 ##  Prerequisites
 ### Verify Release Privileges
-* Write access to the JDynA GitHub repository hosted at https://github.com/CINECA/JDynA.
+* Write access to the JDynA GitHub repository hosted at https://github.com/4Science/JDynA.
 
 ### Use Maven 3 or above
 Make sure you're using a recent version of Maven. As of this writing, Maven 3.0.3 or 3.0.4 is known to work. 
@@ -38,6 +38,6 @@ _more details: http://maven.apache.org/maven-release/maven-release-plugin/exampl
 _more details: http://maven.apache.org/maven-release/maven-release-plugin/examples/perform-release.html_
 
 if mvn release has errors, then follow this step:
-* clone mvn-repo `git clone git@github.com:CILEA/mvn-repo.git`
+* clone mvn-repo `git clone git@github.com:4Science/mvn-repo.git`
 * from jdyna root run `mvn -DaltDeploymentRepository=repo::default::file:../mvn-repo/releases clean deploy`
 * go into mvn-repo and add/commit/push the changes
